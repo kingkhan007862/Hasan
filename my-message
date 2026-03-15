@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You</title>
+
+<style>
+body{
+background:black;
+color:white;
+text-align:center;
+font-family:sans-serif;
+margin-top:200px;
+}
+
+h1{
+font-size:40px;
+}
+
+p{
+font-size:28px;
+color:#ff4d6d;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>💔 একটি মেসেজ 💔</h1>
+
+<p>
+আমি এক বেহায়া ঘুড়ি <br>
+তুমি না চাইলেও তোমার আকাশে উড়ি 😥💔
+</p>
+
+<!-- Bekhayali Music -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/VOLKJJvfAbg?autoplay=1&loop=1"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+</body>
+</html>
